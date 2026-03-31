@@ -1,0 +1,373 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f0f0f0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header.header {
+    background-color: #0052CC;
+    color: white;
+    padding: 20px 0;
+    border-bottom: 3px solid #FF6B35;
+}
+
+header.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border: 2px solid transparent;
+}
+
+.nav a:hover {
+    border-bottom: 2px solid #FFD700;
+}
+
+.hero {
+    position: relative;
+    height: 300px;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 82, 204, 0.8);
+    color: white;
+    padding: 20px 40px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.hero-text h2 {
+    font-size: 28px;
+    margin: 0;
+}
+
+main {
+    background-color: white;
+    padding: 30px 0;
+}
+
+.section {
+    margin-bottom: 40px;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    background-color: #fafafa;
+}
+
+.section h2 {
+    color: #0052CC;
+    font-size: 24px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #FF6B35;
+    padding-bottom: 10px;
+}
+
+.section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.servicos-list {
+    list-style: none;
+    padding: 0;
+}
+
+.servicos-list li {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: white;
+    border-left: 5px solid #FFD700;
+    border-radius: 3px;
+}
+
+.servicos-list h3 {
+    color: #0052CC;
+    margin-bottom: 10px;
+}
+
+.servicos-list p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.missao-box {
+    background-color: #e3f2fd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #0052CC;
+    border-radius: 3px;
+}
+
+.missao-box h3 {
+    color: #0052CC;
+    margin-bottom: 10px;
+}
+
+.visao-box {
+    background-color: #fff3e0;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #FF6B35;
+    border-radius: 3px;
+}
+
+.visao-box h3 {
+    color: #FF6B35;
+    margin-bottom: 10px;
+}
+
+.valores-box {
+    background-color: #fffde7;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #FFD700;
+    border-radius: 3px;
+}
+
+.valores-box h3 {
+    color: #F57F17;
+    margin-bottom: 10px;
+}
+
+.valores-box ul {
+    list-style-position: inside;
+    margin: 0;
+}
+
+.valores-box li {
+    margin-bottom: 8px;
+}
+
+.tabela-oportunidades {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+.tabela-oportunidades thead {
+    background-color: #0052CC;
+    color: white;
+}
+
+.tabela-oportunidades th {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+
+.tabela-oportunidades td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+.tabela-oportunidades tbody tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+.tabela-oportunidades tbody tr:hover {
+    background-color: #e3f2fd;
+}
+
+.desafios-list {
+    list-style: none;
+    padding: 0;
+}
+
+.desafios-list li {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: white;
+    border-left: 5px solid #FF6B35;
+    border-radius: 3px;
+}
+
+.desafios-list h3 {
+    color: #0052CC;
+    margin-bottom: 10px;
+}
+
+.desafios-list p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.formulario-contato {
+    background-color: #f5f5f5;
+    padding: 25px;
+    border: 2px solid #0052CC;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.campo-formulario {
+    margin-bottom: 20px;
+    display: block;
+}
+
+.campo-formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #0052CC;
+}
+
+.campo-formulario input[type="text"],
+.campo-formulario input[type="email"],
+.campo-formulario select,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.campo-formulario input[type="text"]:focus,
+.campo-formulario input[type="email"]:focus,
+.campo-formulario select:focus,
+.campo-formulario textarea:focus {
+    outline: none;
+    border: 2px solid #0052CC;
+    background-color: #f0f7ff;
+}
+
+.campo-formulario input[type="submit"] {
+    background-color: #FF6B35;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.campo-formulario input[type="submit"]:hover {
+    background-color: #E55100;
+}
+
+.info-contato {
+    background-color: #e3f2fd;
+    padding: 20px;
+    border-left: 5px solid #0052CC;
+    border-radius: 3px;
+}
+
+.info-contato h3 {
+    color: #0052CC;
+    margin-bottom: 15px;
+}
+
+.info-contato p {
+    margin-bottom: 10px;
+}
+
+.info-contato a {
+    color: #0052CC;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.info-contato a:hover {
+    text-decoration: underline;
+}
+
+footer.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 3px solid #FF6B35;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    header.header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-text h2 {
+        font-size: 20px;
+    }
+
+    .section h2 {
+        font-size: 20px;
+    }
+
+    .tabela-oportunidades {
+        font-size: 12px;
+    }
+
+    .tabela-oportunidades th,
+    .tabela-oportunidades td {
+        padding: 8px;
+    }
+}
